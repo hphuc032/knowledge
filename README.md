@@ -36,11 +36,11 @@ Browse the six categories below for quick revision, presentation preparation, or
 9. Intrusion Detection System
 10. Taxonomy of Malware
 
-## Planned learning paths
+## Learning paths
 
-- **SOC Analyst** — TODO: publish the role-based path.
-- **Penetration Testing** — TODO: publish the role-based path.
-- **Cloud Security** — TODO: publish the role-based path.
+- [SOC Analyst](learning-paths/soc-analyst.md) — From security fundamentals to alert triage and incident handoff.
+- [Penetration Testing](learning-paths/penetration-testing.md) — From scoping and access review to evidence and remediation reporting.
+- [Cloud Security](learning-paths/cloud-security.md) — From identity and network controls to monitoring and security architecture.
 
 ## Contributing
 
@@ -55,6 +55,7 @@ knowledge/
 ├── docs/
 │   ├── references.md
 │   └── refactor/             # Audit, migration map, and implementation plan
+├── learning-paths/           # SOC Analyst, Penetration Testing, and Cloud Security
 ├── templates/                # Topic, lab, and reference templates
 └── topics/
     ├── 01-security-fundamentals/
@@ -67,6 +68,5 @@ knowledge/
 
 ## Roadmap
 
-- Approve the topic-page structure and add source-backed Markdown alongside the visual notes.
-- Add documented defensive exercises and publish the three role-based learning paths.
+- Add documented defensive exercises and fill the TODOs in the learning paths.
 - Extend the collection with application security, cloud security, and SOC and blue-team material.

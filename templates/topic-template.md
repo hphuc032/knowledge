@@ -1,9 +1,9 @@
 # TODO: Topic title
 
-**Template status:** The nine-section structure is pending approval.
+Use the approved nine-section structure for topic READMEs.
 
 <!--
-After the headings are approved, use their exact wording and order.
+Use the same section headings and order as the existing topic READMEs.
 Mark missing or unsupported information as TODO.
 Keep original PNGs intact. Use descriptive alt text and a relative image path
 from the topic README, for example: ![Describe the visual note](images/overview.png)
